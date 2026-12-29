@@ -57,6 +57,7 @@
     </tr>
 </table>
 
+--Table using Both rowspan and colspan--
 <table border="1" cellpadding="10">
     <tr>
         <th colspan="4">Student Examination Report</th>
