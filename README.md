@@ -39,20 +39,20 @@
 </tr>
 </table>
 
---Table using rowspan Attributes--
+<!-- Table using rowspan Attribute -->
 <table border="1" cellpadding="10">
-<tr>
-    <thr>Department</th>
-    <th>Student name</th>
-    <th>Roll No</th>
-</tr>
-<tr>
-    <td>rowspan="2">CSE</td>
-    <td>Arun</td>
-    <td>88</td>
-</tr>
-<tr>
-    <td>Divya</td>
-    <td>92</td>
-</tr>
+    <tr>
+        <th>Department</th>
+        <th>Student name</th>
+        <th>Roll No</th>
+    </tr>
+    <tr>
+        <td rowspan="2">CSE</td>
+        <td>Arun</td>
+        <td>88</td>
+    </tr>
+    <tr>
+        <td>Divya</td>
+        <td>92</td>
+    </tr>
 </table>
