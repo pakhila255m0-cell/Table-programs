@@ -17,9 +17,14 @@
 </table>
 
 <table border="1" cellpadding="10">
-    <tr>
-        <th colspan="3">Student Details</th>
+<tr>
+    <th colspan="3">Student Details</th>
     
+</tr>
+<tr>
+    <th>S.No</th>
+    <th>Name</th>
+    <th>Roll No</th>
 </tr>
 <tr>
     <td>1</td>
