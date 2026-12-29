@@ -1,3 +1,4 @@
+--Table creation--
 <table>
 <tr>
     <th>S.No</th>
@@ -39,7 +40,7 @@
 </tr>
 </table>
 
-<!-- Table using rowspan Attribute -->
+-- Table using rowspan Attribute --
 <table border="1" cellpadding="10">
     <tr>
         <th>Department</th>
@@ -55,4 +56,33 @@
         <td>Divya</td>
         <td>92</td>
     </tr>
+</table>
+
+--Table using both rowspan and colspan--
+<table border="1" cellpadding="10">
+<tr>
+    <th colspan="4" cellpadding="10">Student Examination Report</th>
+</tr>
+<tr>
+    <thr rowspan="2">Roll No</th>
+    <th rowspan="2">Name</th>
+    <th colspan="2">Marks</th>
+    <tr>
+        <th>Internal</th>
+        <th>External</th>
+    </tr>
+</tr>
+<tr>
+<tr>
+    <td>101</td>
+    <td>Ravi</td>
+    <td>25</td>
+    <td>60</td>
+</tr>
+<tr>
+    <td>102</td>
+    <td>priya</td>
+    <td>25</td>
+    <td>68</td>
+</tr>
 </table>
